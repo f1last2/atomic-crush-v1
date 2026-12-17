@@ -1,0 +1,12 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.exr binary
+*.fbx binary
+*.ttf binary
+*.wav binary
+*.mp3 binary
+*.pdf binary
+*.asset -text
+*.unity -text
+*.prefab -text
